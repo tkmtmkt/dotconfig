@@ -82,6 +82,7 @@ in
     tig                 # Gitリポジトリ操作ツール
     tmux                # ターミナル多重化ツール
     tree                # ディレクトリ構造表示ツール
+    yq                  # YAML/JSON/XML等データ処理ツール
   ];
 
   # Home Managerはドットファイルの管理に非常に優れています。
